@@ -24,22 +24,6 @@ Inherits the original HMCL license: **GPLv3 with additional terms**. See the `LI
 
 - **Java 17 or newer**. Verify with:
 
-```bat
-java -version
-```
-
-You should see `17.x`, `21.x` or later. If it prints `1.8.0`, install a newer JDK first.
-
-### Start the launcher
-
-Place the jar in any folder and run it from a command prompt:
-
-```bat
-cd /d "D:\path\to\the\folder"
-java -jar "HMCL-3.18-video-wallpaper.jar"
-```
-
-On first launch the launcher downloads JavaFX (including the added `javafx.media` module), so it needs access to Maven Central.
 
 ### Put the video in place
 
@@ -67,29 +51,7 @@ To revert to the normal image/theme wallpaper, delete `.hmcl\background.mp4` and
 | Video codec | H.264 / AVC, 8-bit `yuv420p` | H.265 / HEVC, AV1, VP9, 10-bit H.264 |
 | Audio codec | AAC, MP3, or no audio track | AC3, DTS, FLAC, etc. |
 
-Check an existing file with:
 
-```bat
-ffmpeg -i "background.mp4"
-```
-
-It is directly usable when the output shows `Video: h264 ... yuv420p` and `Audio: aac` (or no audio stream at all).
-
-### Converting MKV to MP4
-
-If the file is already H.264 + AAC, remux it (fast, no quality loss):
-
-```bat
-ffmpeg -i "input.mkv" -c copy -movflags +faststart "background.mp4"
-```
-
-Otherwise transcode, and downscale to 1080p to reduce decoding cost:
-
-```bat
-ffmpeg -i "input.mkv" -an -vf "scale=-2:1080" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -movflags +faststart "background.mp4"
-```
-
-`-an` drops the audio track; the wallpaper is muted anyway and the file gets smaller.
 
 ### Notes
 
