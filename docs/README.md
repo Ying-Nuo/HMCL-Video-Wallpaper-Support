@@ -16,7 +16,8 @@ This is a personal, unofficial fork of [HMCL](https://github.com/HMCL-dev/HMCL) 
 
 ## License
 
-Inherits the original HMCL license: **GPLv3 with additional terms**. See the `LICENSE` file in the repository root./nIn accordance with the additional terms, the modified build uses a distinct name/version identifier and retains the original copyright notices.
+- Inherits the original HMCL license: **GPLv3 with additional terms**. See the `LICENSE` file in the repository root.
+- In accordance with the additional terms, the modified build uses a distinct name/version identifier and retains the original copyright notices.
 
 
 
