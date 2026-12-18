@@ -1,3 +1,23 @@
+# HMCL Video Wallpaper Fork (AI-Assisted)
+
+> ⚠️ **Unofficial fork:** This project is not affiliated with or endorsed by the HMCL-dev team.
+
+This is a personal, unofficial fork of [HMCL](https://github.com/HMCL-dev/HMCL) with video wallpaper support. Modifications were made with the assistance of AI.
+
+## Disclaimer
+
+- **AI-assisted:** Changes were generated or organized with AI assistance.
+- **No maintenance guarantee:** No guarantee of ongoing updates or compatibility fixes.
+- **Do not report bugs:** Please do not open issues or submit bug reports. Problems may be ignored.
+- **Use at your own risk:** Provided "AS IS", without warranty of any kind.
+
+## License
+
+Inherits the original HMCL license: **GPLv3 with additional terms**. See the `LICENSE` file in the repository root.
+
+
+
+
 <!-- #BEGIN BLOCK -->
 <!-- #PROPERTY NAME=TITLE -->
 <div align="center">
