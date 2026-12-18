@@ -18,6 +18,91 @@ Inherits the original HMCL license: **GPLv3 with additional terms**. See the `LI
 
 
 
+## Usage
+
+### Requirements
+
+- **Java 17 or newer**. Verify with:
+
+```bat
+java -version
+```
+
+You should see `17.x`, `21.x` or later. If it prints `1.8.0`, install a newer JDK first.
+
+### Start the launcher
+
+Place the jar in any folder and run it from a command prompt:
+
+```bat
+cd /d "D:\path\to\the\folder"
+java -jar "HMCL-3.18-video-wallpaper.jar"
+```
+
+On first launch the launcher downloads JavaFX (including the added `javafx.media` module), so it needs access to Maven Central.
+
+### Put the video in place
+
+The video **must** be named `background.mp4` (or `background.m4v`) and must be placed directly inside the launcher data directory `.hmcl`:
+
+```
+<launcher folder>\
+├─ HMCL-3.18-video-wallpaper.jar
+└─ .hmcl\
+   └─ background.mp4      <-- the wallpaper video
+```
+
+- `.hmcl` is a hidden folder created on the first launch. When using `HMCLauncher.exe`, it sits next to the exe.
+- The file name cannot be changed. `wallpaper.mp4`, `cat.mp4` etc. are ignored.
+- On Windows the folder is hidden by default; enable "View → Hidden items" or type the path into the address bar.
+- After placing the file, **fully exit and restart** the launcher.
+
+To revert to the normal image/theme wallpaper, delete `.hmcl\background.mp4` and restart.
+
+### Supported video formats
+
+| Item | Supported | Not supported |
+| --- | --- | --- |
+| Container | `.mp4`, `.m4v` | `.mkv`, `.avi`, `.mov` (ProRes), `.webm` |
+| Video codec | H.264 / AVC, 8-bit `yuv420p` | H.265 / HEVC, AV1, VP9, 10-bit H.264 |
+| Audio codec | AAC, MP3, or no audio track | AC3, DTS, FLAC, etc. |
+
+Check an existing file with:
+
+```bat
+ffmpeg -i "background.mp4"
+```
+
+It is directly usable when the output shows `Video: h264 ... yuv420p` and `Audio: aac` (or no audio stream at all).
+
+### Converting MKV to MP4
+
+If the file is already H.264 + AAC, remux it (fast, no quality loss):
+
+```bat
+ffmpeg -i "input.mkv" -c copy -movflags +faststart "background.mp4"
+```
+
+Otherwise transcode, and downscale to 1080p to reduce decoding cost:
+
+```bat
+ffmpeg -i "input.mkv" -an -vf "scale=-2:1080" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -movflags +faststart "background.mp4"
+```
+
+`-an` drops the audio track; the wallpaper is muted anyway and the file gets smaller.
+
+### Notes
+
+- The video is muted, loops forever, and is center-cropped to cover the whole window (`background-size: cover`), recalculated live while resizing.
+- Playback pauses automatically when the window is minimized and resumes when restored.
+- If the file is missing, corrupted, or `javafx.media` is unavailable, the launcher falls back to the normal image background instead of failing.
+- 1080p and a few dozen MB is the sweet spot; 4K 60 fps noticeably increases CPU/GPU usage and power draw.
+- On Linux, JavaFX Media requires GStreamer with `gst-libav` for H.264; without it the launcher silently falls back to the image background.
+- `Signature is missing` in the log and the Nightly/unofficial-build notice are expected, because this build is not officially signed.
+
+
+
+
 <!-- #BEGIN BLOCK -->
 <!-- #PROPERTY NAME=TITLE -->
 <div align="center">
