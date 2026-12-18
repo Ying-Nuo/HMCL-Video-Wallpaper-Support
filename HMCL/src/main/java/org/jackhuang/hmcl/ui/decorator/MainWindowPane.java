@@ -149,21 +149,37 @@ final class MainWindowPane extends StackPane {
 
     /// Creates the launcher-background layer and keeps it synchronized with the active theme.
     ///
+    /// When `background.mp4` exists in the launcher data directory, it is played as a looping,
+    /// muted, center-cropped video wallpaper instead of the configured image background.
+    ///
     /// @return the mouse-transparent background node
     private Region createBackgroundNode() {
-        Region backgroundNode = new Region();
-        backgroundNode.setMouseTransparent(true);
-        StackPane.setAlignment(backgroundNode, Pos.BOTTOM_CENTER);
+        Region imageNode = new Region();
+        imageNode.setMouseTransparent(true);
         holder.onWeakChangeAndOperate(Themes.backgroundProperty(), background -> {
             double opacity = background.opacity();
             if (opacity >= 0.001) {
-                backgroundNode.setBackground(background.background());
-                backgroundNode.setOpacity(opacity);
+                imageNode.setBackground(background.background());
+                imageNode.setOpacity(opacity);
             } else {
-                backgroundNode.setBackground(null);
-                backgroundNode.setOpacity(0);
+                imageNode.setBackground(null);
+                imageNode.setOpacity(0);
             }
         });
+
+        StackPane backgroundNode = new StackPane(imageNode);
+        backgroundNode.setMouseTransparent(true);
+        StackPane.setAlignment(backgroundNode, Pos.BOTTOM_CENTER);
+
+        // Video wallpaper is optional: it needs both the JavaFX Media module and a decodable file.
+        if (MediaSupport.isAvailable()) {
+            VideoWallpaper videoWallpaper = VideoWallpaper.play(backgroundNode);
+            if (videoWallpaper != null) {
+                backgroundNode.getChildren().add(0, videoWallpaper.node());
+                imageNode.setVisible(false);
+            }
+        }
+
         return backgroundNode;
     }
 

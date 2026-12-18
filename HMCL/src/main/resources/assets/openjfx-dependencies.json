@@ -24,6 +24,14 @@
         "version": "20.0.2",
         "classifier": "win-x86",
         "sha1": "ff915bcda30dc40539f7bfb7db04d543d2138d1a"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "20.0.2",
+        "classifier": "win-x86",
+        "sha1": "8da5b3186dd364b24edb81b50ec831c3605eccac"
       }
     ]
   },
@@ -52,6 +60,14 @@
         "version": "21.0.13.1",
         "classifier": "win",
         "sha1": "8df549ee6a93091680c4d2f395d6945c7157e6da"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.13.1",
+        "classifier": "win",
+        "sha1": "42bce66d35327c47dc4b1c242bf0797970a3bbf2"
       }
     ],
     "modern": [
@@ -78,6 +94,14 @@
         "version": "25.0.5.1",
         "classifier": "win",
         "sha1": "1438fd0851cece86e4808822d0f680be8843a89f"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "25.0.5.1",
+        "classifier": "win",
+        "sha1": "84b4526783fabc47d91b6aba7b8d23487bc8b8e6"
       }
     ]
   },
@@ -134,6 +158,14 @@
         "version": "21.0.13.1",
         "classifier": "mac",
         "sha1": "a08cdb06668f8b1a5058288eea3f186de8cfd234"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.13.1",
+        "classifier": "mac",
+        "sha1": "e160db9ce0fb769037ffbf1411c2a36ff8e0a733"
       }
     ],
     "modern": [
@@ -160,6 +192,14 @@
         "version": "25.0.5.1",
         "classifier": "mac",
         "sha1": "0a2b5f0587c78417228d1e617dfcbff2c686c76d"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "25.0.5.1",
+        "classifier": "mac",
+        "sha1": "45052fdf9cfed394a95cd435b7a35b583690d788"
       }
     ]
   },
@@ -188,6 +228,14 @@
         "version": "21.0.13.1",
         "classifier": "mac-aarch64",
         "sha1": "72b688d29a8903387f7b9c4602bd3652a5aaf090"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.13.1",
+        "classifier": "mac-aarch64",
+        "sha1": "124a732f3ac4f09d5c6f60b9cb757cdb9089c7b6"
       }
     ],
     "modern": [
@@ -214,6 +262,14 @@
         "version": "25.0.5.1",
         "classifier": "mac-aarch64",
         "sha1": "1c44463df2328f0b89c8027d1dbb25c5e7f514be"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "25.0.5.1",
+        "classifier": "mac-aarch64",
+        "sha1": "c59a97bf6a708240c5f21e79f7c0e8fb33477d64"
       }
     ]
   },
@@ -242,6 +298,14 @@
         "version": "21.0.13.1",
         "classifier": "linux",
         "sha1": "b4e7d4eb8769f61728565f2eb9ad18cb450f7f43"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.13.1",
+        "classifier": "linux",
+        "sha1": "bb185c9d46f640f313f2e8e1df40a4d195e2c6fc"
       }
     ],
     "modern": [
@@ -268,6 +332,14 @@
         "version": "25.0.5.1",
         "classifier": "linux",
         "sha1": "6ead11216ea0032230446b46ee5c625d99602e0d"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "25.0.5.1",
+        "classifier": "linux",
+        "sha1": "8535ac8dfbafa6eb61b209e0a132f841c34eccd1"
       }
     ]
   },
@@ -296,6 +368,14 @@
         "version": "21.0.1",
         "classifier": "linux-arm32-monocle",
         "sha1": "ebea6e7942971911f41e600ea75c6fc40c9dc849"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.1",
+        "classifier": "linux-arm32-monocle",
+        "sha1": "a97bd77fc155794f2927fb1d785ffe0bad8ac0cf"
       }
     ]
   },
@@ -324,6 +404,14 @@
         "version": "21.0.1",
         "classifier": "linux-aarch64",
         "sha1": "ad7b31977534f66e80ebb939a88651cba2c34122"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.1",
+        "classifier": "linux-aarch64",
+        "sha1": "782016e6f99d34e592776a164283b294bbae598c"
       }
     ],
     "modern": [
@@ -350,6 +438,14 @@
         "version": "25.0.5.1",
         "classifier": "linux-aarch64",
         "sha1": "e20d17461e83dbfff45679fb6765ffeebb16a548"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.openjfx",
+        "artifactId": "javafx-media",
+        "version": "25.0.5.1",
+        "classifier": "linux-aarch64",
+        "sha1": "32b31afe64b2ced55018f345873bd87004b844ea"
       }
     ]
   },
@@ -378,6 +474,14 @@
         "version": "17.0.8-loongarch64",
         "classifier": "linux",
         "sha1": "1c8b0141bec93ed21d7c0e9a2f69a1c7e3c734d2"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.glavo.hmcl.openjfx",
+        "artifactId": "javafx-media",
+        "version": "17.0.8-loongarch64",
+        "classifier": "linux",
+        "sha1": "7ac7d0eab9a86a32ca90447ade380a51602f037d"
       }
     ]
   },
@@ -406,6 +510,14 @@
         "version": "19-ea+10-loongson64",
         "classifier": "linux",
         "sha1": "8a16096d42de70f2548f18840cdcd49a07fc1654"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.glavo.hmcl.openjfx",
+        "artifactId": "javafx-media",
+        "version": "19-ea+10-loongson64",
+        "classifier": "linux",
+        "sha1": "d8c36f54f08250e3cb0475df1473e1a17e290d84"
       }
     ]
   },
@@ -434,6 +546,14 @@
         "version": "19.0.2.1-riscv64",
         "classifier": "linux",
         "sha1": "efe6a87ea24972d45f1931528f87e64a53bd2232"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.glavo.hmcl.openjfx",
+        "artifactId": "javafx-media",
+        "version": "19.0.2.1-riscv64",
+        "classifier": "linux",
+        "sha1": "66b155994909e2fe425c0f700a44c755cbe6a39c"
       }
     ]
   },
@@ -462,6 +582,14 @@
         "version": "21.0.11-freebsd",
         "classifier": "freebsd",
         "sha1": "41590baecf9637e3fc1f7d9479527cf6eb9e8d44"
+      },
+      {
+        "module": "javafx.media",
+        "groupId": "org.glavo.hmcl.openjfx",
+        "artifactId": "javafx-media",
+        "version": "21.0.11-freebsd",
+        "classifier": "freebsd",
+        "sha1": "d88dfcb2dbe3a4b6c06c80cb06f8f4b1384e228e"
       }
     ]
   }
